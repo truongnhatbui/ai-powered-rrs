@@ -13,8 +13,6 @@ Transform restaurant descriptions, customer reviews, and food images into struct
 
 ## Libraries
 
-```
-
 For this project, I will be using the following libraries:
 
 * [`numpy`](https://numpy.org/) for numerical operations and handling array-based data during preprocessing and analysis
@@ -32,7 +30,6 @@ For this project, I will be using the following libraries:
 
 These libraries together enable me to transform raw restaurant description text into structured, machine-readable knowledge using GenAI-powered workflows.
 
-```
 ---
 
 ## Best Practices
