@@ -5,8 +5,8 @@ __pycache__/
 venv/
 
 # Data folders (cache/outputs)
-data/cache/
-data/outputs/
+#data/cache/
+#data/outputs/
 
 # API keys and secrets
 .env
